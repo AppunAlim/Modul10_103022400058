@@ -1,7 +1,16 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Modul10_103022400058\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE751320-59A0-7165-E277-B7CE9EF0FB3B}|Modul10_103022400058\\Modul10_103022400058.csproj|d:\\modul10_103022400058\\modul10_103022400058\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE751320-59A0-7165-E277-B7CE9EF0FB3B}|Modul10_103022400058\\Modul10_103022400058.csproj|solutionrelative:modul10_103022400058\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE751320-59A0-7165-E277-B7CE9EF0FB3B}|Modul10_103022400058\\Modul10_103022400058.csproj|d:\\modul10_103022400058\\modul10_103022400058\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE751320-59A0-7165-E277-B7CE9EF0FB3B}|Modul10_103022400058\\Modul10_103022400058.csproj|solutionrelative:modul10_103022400058\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -14,16 +23,12 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         },
         {
           "DockedWidth": 1572,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -32,6 +37,32 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "D:\\Modul10_103022400058\\Modul10_103022400058\\Controllers\\GameController.cs",
+              "RelativeDocumentMoniker": "Modul10_103022400058\\Controllers\\GameController.cs",
+              "ToolTip": "D:\\Modul10_103022400058\\Modul10_103022400058\\Controllers\\GameController.cs",
+              "RelativeToolTip": "Modul10_103022400058\\Controllers\\GameController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T00:03:35.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Game.cs",
+              "DocumentMoniker": "D:\\Modul10_103022400058\\Modul10_103022400058\\Game.cs",
+              "RelativeDocumentMoniker": "Modul10_103022400058\\Game.cs",
+              "ToolTip": "D:\\Modul10_103022400058\\Modul10_103022400058\\Game.cs",
+              "RelativeToolTip": "Modul10_103022400058\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T23:59:07.8Z",
+              "EditorCaption": ""
             }
           ]
         }
